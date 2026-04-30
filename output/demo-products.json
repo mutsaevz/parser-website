@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Молоко Домик в деревне 3.2% 950мл",
+    "price": 129.99,
+    "url": "https://lenta.com/product/moloko-domik-v-derevne-950",
+    "category": "молоко"
+  },
+  {
+    "name": "Хлеб Бородинский нарезка 350г",
+    "price": 59.9,
+    "url": "https://lenta.com/product/hleb-borodinskiy-350",
+    "category": "хлеб"
+  },
+  {
+    "name": "Батон Нарезной 400г",
+    "price": 44.5,
+    "url": "https://lenta.com/product/baton-nareznoy-400",
+    "category": "хлеб"
+  }
+]

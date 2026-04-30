@@ -1,0 +1,38 @@
+{
+  "sections": [
+    {
+      "title": "Молочная продукция",
+      "items": [
+        {
+          "name": "Молоко Домик в деревне 3.2% 950мл",
+          "price": 129.99,
+          "url": "/product/moloko-domik-v-derevne-950",
+          "categoryName": "молоко"
+        },
+        {
+          "name": "Кефир 1% 900мл",
+          "currentPrice": "92.50",
+          "link": "https://lenta.com/product/kefir-1-900",
+          "categoryName": "молочные продукты"
+        }
+      ]
+    },
+    {
+      "title": "Хлебобулочные изделия",
+      "items": [
+        {
+          "title": "Хлеб Бородинский нарезка 350г",
+          "regularPrice": 59.90,
+          "seoUrl": "/product/hleb-borodinskiy-350",
+          "category": "хлеб"
+        },
+        {
+          "name": "Батон Нарезной 400г",
+          "discountPrice": 44.50,
+          "url": "/product/baton-nareznoy-400",
+          "section": "хлебобулочные"
+        }
+      ]
+    }
+  ]
+}
